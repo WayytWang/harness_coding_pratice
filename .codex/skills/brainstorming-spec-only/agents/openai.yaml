@@ -1,0 +1,7 @@
+interface:
+  display_name: "Brainstorming (Spec Only)"
+  short_description: "Refine ideas into an approved spec and stop there."
+  default_prompt: "Use $brainstorming-spec-only to refine this idea into a reviewed spec document only."
+
+policy:
+  allow_implicit_invocation: true
